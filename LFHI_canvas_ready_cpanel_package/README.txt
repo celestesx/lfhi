@@ -1,0 +1,1 @@
+Upload all contents into public_html, replacing the current website files. This package follows the latest canvas version and uses corrected asset paths.
